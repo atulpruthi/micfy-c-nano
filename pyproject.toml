@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "micfy-c-nano"
+version = "0.1.0"
+description = "Offline C completion for two-integer helpers"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["torch==2.9.1", "tokenizers==0.22.2"]
+
+[project.scripts]
+micfy-c = "micfy_nano.cli:main"
+
+[tool.setuptools]
+packages = ["micfy_nano"]
+
+[tool.setuptools.package-data]
+micfy_nano = ["router.json", "assets/*", "notices/**/*"]

@@ -1,0 +1,26 @@
+{
+  "private_alpha_general_tasks": 12,
+  "general_compiled": 3,
+  "general_passed": 0,
+  "unsupported_signatures": 9,
+  "clean_install_matches": 36,
+  "python": "3.12.12",
+  "device": "macOS Apple silicon CPU",
+  "confirmation": {
+    "dev": [
+      24,
+      4,
+      24
+    ],
+    "release": [
+      36,
+      6,
+      36
+    ],
+    "confirmation": [
+      36,
+      6,
+      36
+    ]
+  }
+}
